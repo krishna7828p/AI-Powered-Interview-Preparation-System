@@ -29,7 +29,7 @@ public class OpenAIService {
     @Autowired
     private UserRepo userRepo;
     private  final String API_URL = "https://openrouter.ai/api/v1/chat/completions";
-    private  final String API_KEY ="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";
+    private  final String API_KEY ="*****************************************************************";
 
     public Question generateQuestions(GenerateQuestionInDTO generateQuestionInDTO) {
         String topic= generateQuestionInDTO.getTopic();
