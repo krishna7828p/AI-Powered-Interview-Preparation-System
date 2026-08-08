@@ -1,0 +1,171 @@
+.profile{
+  height: 100vh;
+  margin: 0;
+
+  /* ❌ overflow hidden was blocking button clicks */
+  /* overflow: hidden; */
+
+  /* ✅ FIX (UI unchanged) */
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.profile-page {
+  display: flex;
+  gap: 5px;
+  padding-left: 320px;
+  padding-right: 250px;
+  padding-bottom: 4px;
+  margin-top: 0px;
+  background: rgba(0, 0, 0, 0.651);
+}
+
+/* LEFT PANEL */
+.left-section {
+  background:#1111119f;
+  padding:20px;
+  border-radius:5px;
+  color:white;
+  height:100vh;
+  margin-top: 5px;
+  max-height: 870px;
+}
+
+.profile-card{
+  text-align:center;
+  margin-top: 40px;
+}
+
+.profile-card h3{
+  margin-top: 40px;
+}
+
+.profile-card ul{
+  margin-top: 20px;
+  padding:20px;
+  color:white;
+}
+
+.profile-card ul li{
+  background: #2c2a2a;
+  margin: 8px;
+  border-radius: 20px;
+  list-style: none;
+}
+
+.avatar{
+  width:100px;
+  height:100px;
+  border-radius:50%;
+}
+
+/* RIGHT PANEL */
+.right-section{
+  background:#181818a6;
+  padding:20px;
+  border-radius:5px;
+  color:white;
+  width: 1100px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  max-height: 890px;
+}
+
+.stats-card {
+  padding:5px;
+  border-radius:10px;
+  text-align:center;
+  height: 80px;
+}
+
+.question-list p{
+  padding:8px;
+  background:#2c2a2a;
+  margin:5px 0;
+  border-radius:5px;
+}
+
+.questions-scroll{
+  max-height: 480px;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+/* STATS */
+.stats-wrapper{
+  display:flex;
+  gap:20px;
+  align-items:center;
+}
+
+.level-column{
+  display:flex;
+  flex-direction:column;
+}
+
+.stats-card{
+  width:130px;
+  background:#2a2a2a;
+  border-radius:10px;
+  padding:5px;
+  margin-bottom:15px;
+  text-align:center;
+  color:white;
+}
+
+.big-total{
+  width:180px;
+  height:270px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+/* TOPIC BUTTONS */
+.topic-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.topic-btn {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background-color: #2e2e2e;
+  color: white;
+  cursor: pointer;
+  text-align: center;
+}
+
+.topic-btn.active {
+  background-color: #0e7b7b;
+}
+
+
+.pre-next-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+
+  position: relative;
+  z-index: 100;  
+}
+
+.pre-next-button button {
+  padding: 6px 14px;
+  background-color: #1f2937;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.pre-next-button button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}

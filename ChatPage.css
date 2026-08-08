@@ -1,0 +1,168 @@
+/* ===================== LEETCODE GREY THEME ===================== */
+:root {
+  --bg: #f5f6f7;
+  --panel-left: #ffffff;
+  --panel-right: #f9fafb;
+  --border: #e5e7eb;
+  --text: #1f2937;
+  --text-muted: #6b7280;
+  --accent: #374151;
+  --accent-hover: #1f2937;
+  --soft-box: #f3f4f6;
+}
+
+/* ===================== PAGE ===================== */
+.chat-container {
+  display: flex;
+  height: calc(100vh - 64px);
+  background-color: var(--bg);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* ===================== LEFT (QUESTION) ===================== */
+.left-panel {
+  width: 45%;
+  background-color: var(--panel-left);
+  border-right: 1px solid var(--border);
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* ===================== RIGHT (ANSWER) ===================== */
+.right-panel {
+  width: 55%;
+  background-color: var(--panel-right);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===================== HEADINGS ===================== */
+.left-panel h2,
+.right-panel h2 {
+  color: var(--text);
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* ===================== DROPDOWNS ===================== */
+.dropdowns select {
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background-color: #ffffff;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.dropdowns select:focus {
+  border-color: var(--accent);
+  outline: none;
+}
+
+/* ===================== BUTTONS ===================== */
+.dropdowns button,
+.submit-btn {
+  background-color: var(--accent);
+  color: #ffffff;
+  padding: 9px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+
+.dropdowns button:hover,
+.submit-btn:hover {
+  background-color: var(--accent-hover);
+}
+
+/* ===================== QUESTION BOX ===================== */
+.question-box {
+  background-color: var(--soft-box);
+  padding: 14px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-size: 14px;
+  margin-top: 10px;
+  border-color: #374151;
+}
+
+/* ===================== TEXTAREA ===================== */
+textarea {
+  flex: 1;
+  resize: none;
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  font-size: 14px;
+  background-color: #ffffff;
+  color: var(--text);
+  max-height: 100px;
+  overflow-y: auto;
+  border-color: #374151;
+}
+
+textarea:focus {
+  border-color: var(--accent);
+  outline: none;
+}
+
+/* ===================== AI REVIEW ===================== */
+.AI-review {
+  margin-top: 16px;
+  padding: 14px;
+
+  background-color: var(--soft-box);
+  border-radius: 6px;
+  border: 1px solid var(--border);
+
+  min-height: 380px;    
+  max-height: 500px;    
+  overflow-y: auto;
+
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Markdown */
+.AI-review h3,
+.AI-review h4 {
+  color: var(--text);
+  margin-top: 10px;
+}
+.AI-review {
+  margin-top: 20px;
+  border-color: #374151;
+}
+.AI-review p {
+  margin-bottom: 8px;
+}
+
+/* ===================== SCROLLBAR (SUBTLE) ===================== */
+.AI-review::-webkit-scrollbar {
+  width: 6px;
+}
+
+.AI-review::-webkit-scrollbar-thumb {
+  background-color: var(--border);
+  border-radius: 4px;
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 900px) {
+  .chat-container {
+    flex-direction: column;
+  }
+
+  .left-panel,
+  .right-panel {
+    width: 100%;
+  }
+}
